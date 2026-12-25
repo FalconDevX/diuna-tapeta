@@ -8,9 +8,9 @@ Samotna postać przemierza pustynię, a jej ślady powoli znikają w piasku. Dar
 
 ## Pobieranie
 
-Wszystkie pliki są w [wydaniu v1.0](https://github.com/FalconDevX/diuna-tapeta/releases/tag/v1.0). Każda wersja kolorów (czerwona i klasyczna) ma:
+Wszystkie pliki są w [wydaniu v1.0](https://github.com/FalconDevX/diuna-tapeta/releases/tag/v1.0). H.264, HEVC i AV1 to **animowane** tapety (filmy). PNG to tapety **statyczne** (nieruchome obrazy). Każda wersja kolorów (czerwona i klasyczna) ma:
 
-| Ekran | H.264 (MP4) | HEVC (MP4) | AV1 (WebM) | Obraz (PNG) |
+| Ekran | Film H.264 (MP4) | Film HEVC (MP4) | Film AV1 (WebM) | Statyczny obraz (PNG) |
 |---|---|---|---|---|
 | 32:9 | 3840×1080, 2560×720 | 5120×1440 | 5120×1440 | 5120×1440 |
 | 21:9 | 3440×1440, 2560×1080 | – | – | 3440×1440 |
