@@ -1,14 +1,14 @@
-# Wydma – animowane tapety
+# Diuna – animowane tapety
 
 Wędrowiec idzie po wydmie, a wiatr powoli zasypuje jego ślady. Animowana tapeta na pulpit, w pętli bez widocznego łączenia.
 
 ![Podgląd](media/czerwona-16x9.jpg)
 
-**Strona z podglądem: __URL__**
+**Strona z podglądem: https://diuna-tapeta.vercel.app**
 
 ## Pobieranie
 
-Wszystkie pliki są w [wydaniu v1.0](https://github.com/FalconDevX/wydma-tapety/releases/tag/v1.0). Każda wersja kolorów (czerwona i klasyczna) ma:
+Wszystkie pliki są w [wydaniu v1.0](https://github.com/FalconDevX/diuna-tapeta/releases/tag/v1.0). Każda wersja kolorów (czerwona i klasyczna) ma:
 
 | Ekran | H.264 (MP4) | HEVC (MP4) | AV1 (WebM) | Obraz (PNG) |
 |---|---|---|---|---|

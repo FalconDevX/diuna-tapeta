@@ -1,8 +1,8 @@
 """Tworzy pliki.js (lista plików do pobrania) z folderu z gotowymi tapetami: python zbuduj_liste.py <folder>"""
 import json, pathlib, re, subprocess, sys
 KOL = ["h264", "hevc", "av1", "obraz"]; out = []; czas = {}
-for f in sorted(pathlib.Path(sys.argv[1]).glob("wydma-*")):
-    kolor, form, w, h, kodek = re.fullmatch(r"wydma-(\w+)-(\d+x\d+)-(\d+)x(\d+)-(\w+)", f.stem).groups()
+for f in sorted(pathlib.Path(sys.argv[1]).glob("diuna-*")):
+    kolor, form, w, h, kodek = re.fullmatch(r"diuna-(\w+)-(\d+x\d+)-(\d+)x(\d+)-(\w+)", f.stem).groups()
     i = json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=codec_name,width,height:format=duration", "-of", "json", str(f)]))
     s = i["streams"][0]
     assert (s["width"], s["height"]) == (int(w), int(h)) and s["codec_name"] == {"obraz": "png"}.get(kodek, kodek), (f, s)

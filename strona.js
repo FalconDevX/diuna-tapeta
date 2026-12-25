@@ -1,5 +1,5 @@
 {
-const $=s=>document.querySelector(s), URLP='https://github.com/FalconDevX/wydma-tapety/releases/download/v1.0/';
+const $=s=>document.querySelector(s), URLP='https://github.com/FalconDevX/diuna-tapeta/releases/download/v1.0/';
 const tlo=$('#tlo'),pod=$('#podglad'),pauza=$('#pauza'),bezRuchu=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const sw=Math.round(screen.width*devicePixelRatio),sh=Math.round(screen.height*devicePixelRatio);
 let stop=bezRuchu;
