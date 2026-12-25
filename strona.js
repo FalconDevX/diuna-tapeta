@@ -38,6 +38,7 @@ for(const v of[tlo,pod])v.addEventListener('loadedmetadata',()=>{v.currentTime=6
 
 function pokaz(){
   const f=wart('f'),k=wart('k'),moje=PLIKI.filter(p=>p.format===f&&p.kolor===k);
+  document.documentElement.dataset.k=k;
   wstaw(tlo,`${k}-16x9`);wstaw(pod,`${k}-${KADR[f][0]}`);
   pod.style.aspectRatio=KADR[f][1];pod.style.objectPosition=KADR[f][2]+'% 50%';
   pod.parentElement.classList.toggle('tel',f==='telefon');
