@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="pl">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dune – animowane tapety</title>
-<meta name="description" content="Animowana tapeta z wędrowcem na wydmie. Na monitor, laptop, tablet i telefon, w dwóch wersjach kolorów. Do pobrania za darmo.">
-<meta property="og:title" content="Dune – animowane tapety na monitor i telefon">
-<meta property="og:description" content="Samotna postać przemierza pustynię, a jej ślady powoli znikają w piasku. Darmowa animowana tapeta na monitor i telefon.">
+<title>Dune – animated wallpapers</title>
+<meta name="description" content="Animated wallpaper of a lone wanderer on a dune. For monitors, laptops, tablets and phones, in two color versions. Free to download.">
+<meta property="og:title" content="Dune – animated wallpapers for desktop and phone">
+<meta property="og:description" content="A lone figure crosses the desert as its footprints slowly fade into the sand. Free animated wallpaper for desktop and phone.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://diuna-tapeta.vercel.app/media/og.jpg">
 <meta name="theme-color" content="#010101">
@@ -20,47 +20,47 @@
   <video id="tlo" muted loop playsinline preload="none" poster="media/czerwona-16x9.jpg" aria-hidden="true" tabindex="-1"></video>
   <div class="txt">
     <h1><svg viewBox="0 0 550 100" role="img" aria-label="Dune" fill="none" stroke="currentColor" stroke-width="13"><path d="M0 6.5H50A43.5 43.5 0 0 1 50 93.5H0M156.5 0V50A43.5 43.5 0 0 0 243.5 50V0M306.5 100V50A43.5 43.5 0 0 1 393.5 50V100M550 6.5H500A43.5 43.5 0 0 0 500 93.5H550"/></svg></h1>
-    <a class="btn" href="#pobierz">Wybierz i pobierz</a>
+    <a class="btn" href="#download">Choose and download</a>
   </div>
 </header>
 <main>
-  <section id="pobierz">
+  <section id="download">
     <div class="glowka">
-      <h2>Pobierz</h2>
+      <h2>Download</h2>
       <div class="wybor">
-        <fieldset><legend>Ekran</legend>
+        <fieldset><legend>Screen</legend>
           <label><input type="radio" name="f" id="f32x9" value="32x9"><span>32:9</span></label>
           <label><input type="radio" name="f" id="f21x9" value="21x9"><span>21:9</span></label>
           <label><input type="radio" name="f" id="f16x9" value="16x9" checked><span>16:9</span></label>
           <label><input type="radio" name="f" id="f16x10" value="16x10"><span>16:10</span></label>
           <label><input type="radio" name="f" id="f3x2" value="3x2"><span>3:2</span></label>
           <label><input type="radio" name="f" id="f4x3" value="4x3"><span>4:3</span></label>
-          <label><input type="radio" name="f" id="ftelefon" value="telefon"><span>Telefon</span></label>
+          <label><input type="radio" name="f" id="ftelefon" value="telefon"><span>Phone</span></label>
         </fieldset>
-        <fieldset><legend>Kolory</legend>
-          <label><input type="radio" name="k" id="kcz" value="czerwona" checked><span>Czerwona</span></label>
-          <label><input type="radio" name="k" id="kkl" value="klasyczna"><span>Klasyczna</span></label>
+        <fieldset><legend>Colors</legend>
+          <label><input type="radio" name="k" id="kcz" value="czerwona" checked><span>Red</span></label>
+          <label><input type="radio" name="k" id="kkl" value="klasyczna"><span>Classic</span></label>
         </fieldset>
       </div>
     </div>
-    <figure><figcaption id="urz" aria-live="polite"></figcaption><video id="podglad" muted loop playsinline preload="none" aria-label="Podgląd wybranej tapety"></video><button id="pauza" type="button">Zatrzymaj</button></figure>
-    <div class="grupa"><h3>Animowane tapety</h3><p id="opis" aria-live="polite"></p></div>
+    <figure><figcaption id="urz" aria-live="polite"></figcaption><video id="podglad" muted loop playsinline preload="none" aria-label="Preview of the selected wallpaper"></video><button id="pauza" type="button">Pause</button></figure>
+    <div class="grupa"><h3>Animated wallpapers</h3><p id="opis" aria-live="polite"></p></div>
     <ul id="lista"></ul>
-    <div class="grupa"><h3>Statyczne tapety</h3><p>Nieruchome obrazy PNG, jedna klatka z animacji.</p></div>
+    <div class="grupa"><h3>Static wallpapers</h3><p>Still PNG images, a single frame from the animation.</p></div>
     <ul id="obrazy"></ul>
-    <noscript><p><a href="https://github.com/FalconDevX/diuna-tapeta/releases/latest">Wszystkie pliki na GitHubie</a></p></noscript>
+    <noscript><p><a href="https://github.com/FalconDevX/diuna-tapeta/releases/latest">All files on GitHub</a></p></noscript>
   </section>
   <section class="jak">
-    <h2>Jak ustawić</h2>
+    <h2>How to set it up</h2>
     <div class="dwa">
-      <div><h3>Wallpaper Engine</h3><p>Otwórz Edytor tapet, utwórz nową tapetę i wskaż pobrany film. Najpewniej zadziała H.264. Żeby tapeta wracała po restarcie, włącz w ustawieniach uruchamianie razem z systemem.</p></div>
-      <div><h3>Lively Wallpaper</h3><p>Darmowy program do Windows. Przeciągnij pobrany film na jego okno i zatwierdź.</p></div>
-      <div><h3>Telefon</h3><p>Na Androidzie ustaw film w aplikacji do tapet wideo. iPhone nie przyjmuje zwykłego filmu jako tapety, więc pobierz obraz PNG.</p></div>
-      <div><h3>Który format?</h3><p><b>H.264</b> działa prawie wszędzie. <b>HEVC</b> i <b>AV1</b> dają najwyższą rozdzielczość na ekranach 5120 × 1440, ale wymagają nowszej karty graficznej, a HEVC w Windows czasem także dodatku ze sklepu Microsoft.</p></div>
+      <div><h3>Wallpaper Engine</h3><p>Open the Wallpaper Editor, create a new wallpaper and select the downloaded video. H.264 is the safest choice. To keep the wallpaper after a restart, turn on starting with Windows in the settings.</p></div>
+      <div><h3>Lively Wallpaper</h3><p>A free app for Windows. Drag the downloaded video onto its window and confirm.</p></div>
+      <div><h3>Phone</h3><p>On Android, set the video with a video wallpaper app. iPhone does not accept a regular video as a wallpaper, so download the PNG image.</p></div>
+      <div><h3>Which format?</h3><p><b>H.264</b> works almost everywhere. <b>HEVC</b> and <b>AV1</b> give the highest resolution on 5120 × 1440 screens, but need a newer graphics card, and HEVC on Windows sometimes also needs an extension from the Microsoft Store.</p></div>
     </div>
   </section>
 </main>
-<footer><p>Scena zrobiona w Blenderze.</p><a href="https://github.com/FalconDevX/diuna-tapeta">Repozytorium na GitHubie</a></footer>
+<footer><p>Scene made in Blender.</p><a href="https://github.com/FalconDevX/diuna-tapeta">GitHub repository</a></footer>
 <script src="pliki.js"></script>
 <script src="strona.js"></script>
 </body>
